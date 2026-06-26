@@ -68,3 +68,4 @@ print("Find the Outliers in age")
 Outliers=df[df['Age']>100]
 print("Found Outliers(s):")
 print(Outliers)
+
